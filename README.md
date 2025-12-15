@@ -1,7 +1,7 @@
-<h1 align="center">👋 Welcome to My GitHub Profile</h1>
+<h1 align="center">👋  Hi, I’m <strong>Hassan Hamza</h1>
 
 <p align="center">
-  👤 Hi, I’m <strong>Hassan Hamza</strong>
+  👤 SOC Analyst</strong>
 </p>
 
 <p>
